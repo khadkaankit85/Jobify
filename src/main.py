@@ -1,23 +1,14 @@
-"""
-Jobify Python Project
-Main application module
-"""
-
-from selenium import webdriver
+from selenium.webdriver.chrome.webdriver import WebDriver as ChromeDriver
+from selenium.webdriver.remote.webdriver import WebDriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from companies.TwoHundredToFiveHundred.jsitelecom import fetch_recent_JSITelecom_jobs
 
-
-def main():
-    """Main application entry point"""
-    print("Jobify Python project with Selenium is ready!")
-    
-    # Example Selenium usage (commented out)
-    # driver = webdriver.Chrome()
-    # driver.get("https://example.com")
-    # driver.quit()
-
+def main() -> None:
+    driver: ChromeDriver = ChromeDriver()
+    #fetch_recent_JSITelecom_jobs(driver)
+    driver.quit()
 
 if __name__ == "__main__":
     main()
