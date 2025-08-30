@@ -3,11 +3,14 @@ from selenium.webdriver.remote.webdriver import WebDriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+
 from companies.TwoHundredToFiveHundred.jsitelecom import fetch_recent_JSITelecom_jobs
+from companies.workday.nasdaq import fetch_recent_nasdaq_jobs
 
 def main() -> None:
     driver: ChromeDriver = ChromeDriver()
-    #fetch_recent_JSITelecom_jobs(driver)
+    # fetch_recent_JSITelecom_jobs(driver)
+    # fetch_recent_nasdaq_jobs(driver)
     driver.quit()
 
 if __name__ == "__main__":
