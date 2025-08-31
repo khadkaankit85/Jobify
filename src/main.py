@@ -9,7 +9,9 @@ from selenium.webdriver.support import expected_conditions as EC
 from companies.TwoHundredToFiveHundred.jsitelecom import fetch_recent_JSITelecom_jobs
 from companies.workday.nasdaq import fetch_recent_nasdaq_jobs
 from companies.TwoHundredToFiveHundred.safesoftware import fetch_recent_SafeSoftware_jobs
+
 from companies.TwoHundredToFiveHundred.redspace import fetch_recent_REDspace_jobs
+from companies.workday.rakutenkobo import fetch_recent_rakutenkobo_jobs
 
 def main() -> None:
     driver: ChromeDriver = ChromeDriver()
@@ -17,6 +19,7 @@ def main() -> None:
     # fetch_recent_nasdaq_jobs(driver)
     # fetch_recent_SafeSoftware_jobs(driver)
     # fetch_recent_REDspace_jobs(driver)
+    # fetch_recent_rakutenkobo_jobs(driver)
     driver.quit()
 
 if __name__ == "__main__":
