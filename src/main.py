@@ -1,3 +1,4 @@
+from companies.workday.terant import fetch_recent_teranet_jobs
 from selenium.webdriver.chrome.webdriver import WebDriver as ChromeDriver
 from selenium.webdriver.remote.webdriver import WebDriver
 from selenium.webdriver.common.by import By
@@ -28,6 +29,7 @@ def main() -> None:
     # fetch_recent_Octasic_jobs(driver)
     # fetch_recent_orbis_jobs(driver)
     # fetch_recent_MayaHTT_jobs(driver)
+    # fetch_recent_teranet_jobs(driver)
     driver.quit()
 
 if __name__ == "__main__":
