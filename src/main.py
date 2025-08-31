@@ -12,7 +12,9 @@ from companies.TwoHundredToFiveHundred.safesoftware import fetch_recent_SafeSoft
 
 from companies.TwoHundredToFiveHundred.redspace import fetch_recent_REDspace_jobs
 from companies.workday.rakutenkobo import fetch_recent_rakutenkobo_jobs
+
 from companies.TwoHundredToFiveHundred.octasic import fetch_recent_Octasic_jobs
+from companies.workday.orbis import fetch_recent_orbis_jobs
 
 def main() -> None:
     driver: ChromeDriver = ChromeDriver()
@@ -22,6 +24,7 @@ def main() -> None:
     # fetch_recent_REDspace_jobs(driver)
     # fetch_recent_rakutenkobo_jobs(driver)
     # fetch_recent_Octasic_jobs(driver)
+    # fetch_recent_orbis_jobs(driver)
     driver.quit()
 
 if __name__ == "__main__":
