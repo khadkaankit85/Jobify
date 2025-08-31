@@ -67,3 +67,4 @@ Thumbs.db
 # Selenium
 geckodriver.log
 chromedriver.log
+sample.js
